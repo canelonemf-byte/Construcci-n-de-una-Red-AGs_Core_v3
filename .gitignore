@@ -26,3 +26,5 @@ artifacts/
 .venv_fix/
 .venv_verify/
 .reqs_light.txt
+
+checksums_*.json
