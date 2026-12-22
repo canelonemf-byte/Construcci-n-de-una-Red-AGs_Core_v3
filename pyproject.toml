@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+testpaths = ["."]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+asyncio_default_test_loop_scope = "function"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore:.*torch\\.distributed\\.reduce_op.*:FutureWarning",
+]
